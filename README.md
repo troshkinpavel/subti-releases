@@ -38,8 +38,10 @@ itself from [subti.app](https://subti.app) — never from GitHub.
 - **Clickable subtitles over VLC.** Your player, your files. Clicks pass through to VLC unless you hold the key.
 - **A word or a whole phrase**, translated in the context of the line it appeared in.
 - **The line's own audio**, cut from the film and played in the actor's voice.
-- **History, then a dictionary.** Keep what is worth learning, review it with spaced repetition.
-- **Export** to plain JSON, or to an Anki deck carrying the line, its audio and the frame.
+- **History, then a dictionary.** Every lookup is kept, and <kbd>⌥</kbd><kbd>H</kbd> opens History from
+  any app, VLC full screen included. Keep what is worth learning, review it with spaced repetition.
+- **Export** a whole film's History or your Dictionary to plain JSON, or the Dictionary to an Anki
+  deck carrying the line, its audio and the frame.
 - **76 languages.** English → Russian is only the default.
 
 ## Requirements
