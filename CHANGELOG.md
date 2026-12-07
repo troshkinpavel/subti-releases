@@ -14,6 +14,28 @@ shasum -a 256 -c SHA256SUMS.txt
 
 ---
 
+## 0.3.8 — build 12
+
+*8 December 2026 · requires macOS 14.0 or later*
+
+**Press the History shortcut again to go back to the film — and History no longer starts the film playing behind it.**
+
+### Improved
+
+- **Press ⌥H again to go back.** With History in front, the History shortcut — ⌥H or your own —
+  puts it away and returns you to VLC, still full screen. History keeps its film, search and
+  selection for next time. With History behind another app, the shortcut brings it forward instead.
+- Subti's diagnostic log (`~/Library/Logs/Subti.log`) no longer records the names or locations of
+  your films and subtitle files, or the words you look up — only what kind of file is playing. It
+  also writes a line when playback changes rather than every second.
+
+### Fixed
+
+- Opening History with ⌥H no longer resumes the film. Holding ⌥ paused it, and opening History used
+  to start it playing again behind the window; now it stays paused until you resume it in VLC.
+- With the library window on its Dictionary tab, the History shortcut now switches it to History.
+
+**SHA-256** · `Subti-0.3.8.dmg` `6578b75816542a7a861924a77a9e3d38eb69fa63b3e9ed3ad59182354c507007`
 ## 0.3.7 — build 10
 
 *21 November 2026 · requires macOS 14.0 or later*
