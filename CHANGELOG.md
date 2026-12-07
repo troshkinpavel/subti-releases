@@ -14,6 +14,40 @@ shasum -a 256 -c SHA256SUMS.txt
 
 ---
 
+## 0.4.0 — build 13
+
+*8 December 2026 · requires macOS 14.0 or later*
+
+**Subti now works with IINA as well as VLC.**
+
+### New
+
+- **IINA support.** Play a film in IINA and Subti works the same way it does in VLC: hold ⌥ and
+  click a word, drag across an expression, and press ⌥H to see what you looked up. With both
+  players open, Subti follows the one in front.
+- IINA needs one setting before it shares its playback with other apps. **Settings ▸ Player**
+  shows the steps and gives you the value to copy. You do this once.
+- In IINA, Subti uses the subtitle IINA has open: a track inside the film, or a subtitle file you
+  added from any folder. A subtitle you choose in Subti for a film still comes first.
+- Audio for clips works with IINA too. Subti cuts clips from the track you're hearing, and switches
+  IINA to the track you pinned for a film.
+- **Open in IINA.** In History and the Dictionary, the button that opens a word's moment in the film
+  uses the player you watch in.
+
+### Changed
+
+- **Settings ▸ VLC** is now **Settings ▸ Player**, with a new IINA section.
+
+### Fixed
+
+- Subti no longer opens VLC when it starts. If you watch in IINA, VLC now stays closed.
+
+### Known limits
+
+- Subti follows one IINA window at a time. With several open, it may not be the one you're watching,
+  so keep one IINA window open.
+
+**SHA-256** · `Subti-0.4.0.dmg` `7de2dfd83dfcf233a557764791086db26931958c6a23ed7bad85147d85870758`
 ## 0.3.8 — build 12
 
 *8 December 2026 · requires macOS 14.0 or later*
